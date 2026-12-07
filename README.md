@@ -1,5 +1,7 @@
 # Brewing Insights: Coffee Vending Sales Analytics
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AagyaAryal/Coffee-Vending-Sales-Analytics/blob/master/Coffeeshopanalysis_final%20%281%29.ipynb)
+
 ## Project Overview
 
 This project analyzes coffee vending machine transactions to understand sales patterns, product demand, repeat purchasing behavior, and demand predictability.
